@@ -1,24 +1,41 @@
-<h1 align = "center"> Hola 👋🏻 
- Soy Paola Gonzalez 👩🏻 </h1>
-<h3 align = "center"> Technical Recruiter </h3>
+<div align="center">
 
-Me encanta acompañar a los candidatos generando una hermosa experiencia 
+# Hi, I'm Pao 👋🏻
 
-Algunos de los perfiles buscados son: Desarrolladores Java , .Net, Python, Ruby and Rails, Fullstack, Front-end , Back-end. También QA Manual y QA Automation. Desarrolladores Mobile , Android e iOS,  DevOps (de todas las nubes), entre otros. 
-Perfiles con en Latam 🇦🇷 🇲🇽 🇨🇴 🇵🇾  🇺🇾 
-No te pierdas trabajar con un equipo dinámico con personas de todos lados del mundo 🌎🌍
+**Technical Recruiter at DataArt · Technical Interview Coordinator · On my way into Project Management**
 
- I’m currently working on 🐥 DataArt [link](https://www.dataart.com.ar/company)
+<img src="https://img.shields.io/badge/📍_Argentina-1F2937?style=flat-square" alt="Location" />
+<img src="https://img.shields.io/badge/🌎_Hiring_across_LATAM-1F2937?style=flat-square" alt="LATAM" />
+<img src="https://img.shields.io/badge/🗣️_Spanish_·_English-1F2937?style=flat-square" alt="Languages" />
 
-💬  Conoce los beneficios que ofrecemos en DataArt [link](https://www.dataart.com.ar/career/career-in-dataart/)
+</div>
 
-🌱 Estudiando y aplicando metodologías ágiles, experiencia del candidato y técnicas de entrevista, entre otros, al área de Talento 
- 
-📫  Encontrame en Linkedin, Twitter, Instagram o por correo: paolagonzalez.rrhh@gmail.com 
+---
 
-😄 Pronouns: Pao / Piolin 
+### 👩🏻‍💻 About me
 
-Fanatica de las Comedy Series como Friends, The Good Place, How I Met Your Mother, Modern Family, y obviamente, Malcolm in the middle
+- 🎯 I hire tech talent across Latin America at **DataArt** 🐥
+- 🧩 I coordinate a team of **100+ technical interviewers** in LATAM
+- 📋 Growing into Project Management: PM School and Scrum Master School (DataArt), Google PM and Stakeholder Management
+- 🎬 Building an animated version of me with **React + Remotion**
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/PaoRrhh)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/paoedithgonzalez/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/paorrhh/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/PaoRrhh)  
+### 🐇 Paola's Rabbit Holes
 
+<!-- TODO: swap this badge for the channel link once it's live -->
+<img src="https://img.shields.io/badge/YouTube-Coming_soon-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube coming soon" />
+
+### 🧰 Toolbox
+
+<img src="https://img.shields.io/badge/Miro-050038?style=flat-square&logo=miro&logoColor=FFD02F" alt="Miro" />
+<img src="https://img.shields.io/badge/Scrum-6DB33F?style=flat-square&logo=scrumalliance&logoColor=white" alt="Scrum" />
+<img src="https://img.shields.io/badge/🎨_Canva-00C4CC?style=flat-square" alt="Canva" />
+<img src="https://img.shields.io/badge/Final_Cut_Pro-000000?style=flat-square&logo=apple&logoColor=white" alt="Final Cut Pro" />
+<br/>
+<img src="https://skillicons.dev/icons?i=react,ts,git,github" alt="React, TypeScript, Git, GitHub" />
+
+### 📫 Let's connect
+
+<a href="https://www.linkedin.com/in/paoedithgonzalez/"><img src="https://img.shields.io/badge/💼_LinkedIn-Paola_Gonzalez-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.dataart.com.ar/career/"><img src="https://img.shields.io/badge/Open_roles-DataArt-111827?style=for-the-badge" alt="Open roles at DataArt" /></a>
+
+☕ Powered by coffee and Sudoku.
